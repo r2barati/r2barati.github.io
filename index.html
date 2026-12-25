@@ -14,6 +14,9 @@
   ul { padding-left: 1.2em; }
   li { margin-bottom: 0.5em; }
   .links a { margin-right: 14px; }
+  .entry { margin-bottom: 0.9em; }
+  .entry .head { font-weight: bold; }
+  .entry .where { color: #444444; }
 </style>
 </head>
 <body>
@@ -32,18 +35,27 @@ Email: <a href="mailto:r2barati@torontomu.ca">r2barati@torontomu.ca</a></p>
 </p>
 
 <h2>About</h2>
-<p>I am a PhD student in Computer Science at Toronto Metropolitan University. I passed my
-candidacy examination in December 2026. Before the PhD, I completed an MSc in Computer Science
-(2024) and a BComm in Law and Business (2023), also at Toronto Metropolitan University.</p>
+<p>I am a PhD student in Computer Science at Toronto Metropolitan University, working with
+Prof. Qinmin (Vivian) Hu. I passed my candidacy examination in December 2026, and my expected
+graduation is Spring 2028. My research asks how an agent that pays for information and
+computation should decide what to pay for, and how much room there is to gain by deciding
+well. Alongside the PhD, I bring an industry background in distribution and decision
+science consulting, and professional training in project management, machine learning, and
+financial risk.</p>
 
 <h2>Research</h2>
 <p>My dissertation, <em>From Uncertain Information to Sequential Action: Diagnosing and
 Realizing Attainable Decision Value</em>, studies agents that pay for information and
-computation as they act. Its central question is how to tell, before any training, how much
-such an agent can gain over the best fixed plan. I define that gain as headroom and give a
-statistical upper bound on it that can be computed from past records, with a probability
-guarantee. My interests are sequential decision making, metareasoning, the value of
-information, and language model agents.</p>
+computation as they act. When such an agent ends no better than a fixed plan, either its
+learning failed or no gain was possible, and the two cannot be told apart after the fact.
+The dissertation separates them before training. It defines headroom as the maximum gain
+over the best fixed plan using only observed history, and gives a statistical upper bound
+on headroom, computed from records of every tool, that holds with a chosen probability when
+tools fail independently. The bound predicts the gains of trained agents across inventory
+control, machine upkeep, and simulated tool use, and it also prices shared tools for
+cooperating agents.</p>
+<p>Research interests: sequential decision making, metareasoning, value of information,
+reinforcement learning, language model agents, and the evaluation of adaptive systems.</p>
 
 <h2>Publications</h2>
 <ul>
@@ -62,10 +74,40 @@ Intelligent Agent Technology (WI-IAT)</em>, 2026. Accepted.
 inventory environments with one shared simulator, information contract and scoring contract
 for reinforcement learning, stochastic programming, heuristics and language-model
 baselines.</li>
+<li><a href="https://github.com/r2barati/gym-invmgmt-paper">gym-invmgmt-paper</a>: code,
+checkpoints and records that reproduce the benchmark paper.</li>
 </ul>
+
+<h2>Education</h2>
+<div class="entry"><span class="head">PhD, Computer Science</span>, Toronto Metropolitan
+University, 2024 to present. <span class="where">Candidacy examination passed December 2026;
+expected graduation Spring 2028.</span></div>
+<div class="entry"><span class="head">MSc, Computer Science</span>, Toronto Metropolitan
+University, 2023 to 2024.</div>
+<div class="entry"><span class="head">BComm, Law and Business</span>, Toronto Metropolitan
+University, 2018 to 2023.</div>
+
+<h2>Experience</h2>
+<div class="entry"><span class="head">Graduate Assistant and Research Assistant</span>,
+Toronto Metropolitan University, 2023 to present. <span class="where">Assisted undergraduate
+computer science laboratories (CPS510). Contributed to the university's CrisisFACTS team at
+TREC 2023.</span></div>
+<div class="entry"><span class="head">President</span>, Shahriar Distribution (Gilaki
+Foods), Thornhill. <span class="where">Wholesale food distribution; I lead the company's
+online and wholesale channel expansion.</span></div>
+<div class="entry"><span class="head">EVIDORIQ Advisory</span>. <span class="where">Decision
+science and AI consulting.</span></div>
 
 <h2>Reviews</h2>
 <p>Reviewer for The Web Conference (WWW) 2027.</p>
+
+<h2>Certifications</h2>
+<ul>
+<li>Project Management Professional (PMP), 2024</li>
+<li>TensorFlow Developer Certificate, 2024</li>
+<li>Financial Risk Manager (FRM) Part I, passed 2024</li>
+<li>CFA Level I, passed 2022</li>
+</ul>
 
 </body>
 </html>
