@@ -3,111 +3,166 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reza Barati — Toronto Metropolitan University</title>
+<title>Reza Barati</title>
+<meta name="description" content="Reza Barati, PhD researcher in Computer Science at Toronto Metropolitan University. Research on reliable decision-making from imperfect information.">
 <style>
-  body { font-family: Georgia, 'Times New Roman', serif; color: #1a1a1a; background: #ffffff;
-         max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.55; }
-  h1 { font-size: 2em; margin-bottom: 0.1em; }
-  h2 { font-size: 1.25em; margin-top: 1.6em; border-bottom: 1px solid #cccccc; padding-bottom: 4px; }
-  .affil { color: #444444; margin-top: 0; }
-  a { color: #00427a; }
-  ul { padding-left: 1.2em; }
-  li { margin-bottom: 0.5em; }
-  .links a { margin-right: 14px; }
-  .entry { margin-bottom: 0.9em; }
-  .entry .head { font-weight: bold; }
-  .entry .where { color: #444444; }
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: #222;
+    background: #fff;
+    margin: 0;
+  }
+  .wrap {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 4rem;
+  }
+  h1 { font-size: 1.7rem; font-weight: bold; margin: 0 0 0.3rem; }
+  h2 { font-size: 1.15rem; font-weight: bold; margin: 2.2rem 0 0.8rem; scroll-margin-top: 1rem; }
+  h3 { font-size: 1rem; font-weight: bold; margin: 0 0 0.4rem; }
+  p { margin: 0 0 1rem; }
+  .affil { margin: 0 0 1.2rem; }
+  a { color: #1a0dab; }
+  .contact { margin: 0 0 1.5rem; }
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    flex-wrap: wrap;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 0.88rem;
+    background: #f5f7fa;
+    padding: 0.7rem 1rem;
+    border-radius: 6px;
+    margin-bottom: 2rem;
+  }
+  .topbar .sitename { font-weight: 600; color: #222; text-decoration: none; }
+  .topbar nav a { color: #555; text-decoration: none; margin-left: 1.1rem; }
+  .topbar nav a:hover { color: #1a0dab; text-decoration: underline; }
+  .post {
+    background: #f5f7fa;
+    padding: 1.2rem 1.4rem;
+    border-radius: 6px;
+    margin: 0 0 1.5rem;
+  }
+  .post > :last-child { margin-bottom: 0; }
+  .stamp { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #888; margin: 0 0 0.3rem; }
+  figure { margin: 1.2rem 0; }
+  figure img { max-width: 100%; height: auto; display: block; border: 1px solid #e5e5e5; }
+  figcaption { font-size: 0.82rem; color: #777; margin-top: 0.5rem; line-height: 1.5; }
+  .footer { margin-top: 3rem; font-size: 0.85rem; color: #777; }
 </style>
 </head>
 <body>
+<div class="wrap">
+
+<div class="topbar">
+  <a class="sitename" href="#">Reza Barati</a>
+  <nav>
+    <a href="#research">Research</a>
+    <a href="#selected">Selected research</a>
+    <a href="#about">About</a>
+  </nav>
+</div>
 
 <h1>Reza Barati</h1>
-<p class="affil">PhD Student, Department of Computer Science<br>
-Toronto Metropolitan University<br>
-Supervisor: Prof. Qinmin (Vivian) Hu<br>
-Email: <a href="mailto:r2barati@torontomu.ca">r2barati@torontomu.ca</a></p>
+<p class="affil">PhD researcher in Computer Science, Toronto Metropolitan University.</p>
+<p class="contact"><a href="https://github.com/r2barati">GitHub</a> &middot; <a href="https://scholar.google.com/citations?user=N88TrcQAAAAJ&hl=en">Google Scholar</a> &middot; <a href="https://orcid.org/0009-0004-2030-4981">ORCID</a> &middot; <a href="mailto:r2barati@torontomu.ca">Email</a></p>
 
-<p class="links">
-<a href="https://github.com/r2barati">GitHub</a>
-<a href="https://orcid.org/0009-0004-2030-4981">ORCID</a>
-<a href="https://ca.linkedin.com/in/reza-barati-279284275">LinkedIn</a>
-<a href="https://huggingface.co/rezabarati">Hugging Face</a>
-</p>
+<p>I study how AI systems turn uncertain information into reliable decisions over time: how they acquire information, interpret it, and convert it into sequential actions &mdash; and how we can tell whether each part actually improves outcomes.</p>
 
-<h2>About</h2>
-<p>I am a PhD student in Computer Science at Toronto Metropolitan University, working with
-Prof. Qinmin (Vivian) Hu. I passed my candidacy examination in December 2026, and my expected
-graduation is Spring 2028. My research asks how an agent that pays for information and
-computation should decide what to pay for, and how much room there is to gain by deciding
-well. Alongside the PhD, I bring an industry background in distribution and decision
-science consulting, and professional training in project management, machine learning, and
-financial risk.</p>
+<h2>Open to collaboration</h2>
 
-<h2>Research</h2>
-<p>My dissertation, <em>From Uncertain Information to Sequential Action: Diagnosing and
-Realizing Attainable Decision Value</em>, studies agents that pay for information and
-computation as they act. When such an agent ends no better than a fixed plan, either its
-learning failed or no gain was possible, and the two cannot be told apart after the fact.
-The dissertation separates them before training. It defines headroom as the maximum gain
-over the best fixed plan using only observed history, and gives a statistical upper bound
-on headroom, computed from records of every tool, that holds with a chosen probability when
-tools fail independently. The bound predicts the gains of trained agents across inventory
-control, machine upkeep, and simulated tool use, and it also prices shared tools for
-cooperating agents.</p>
-<p>Research interests: sequential decision making, metareasoning, value of information,
-reinforcement learning, language model agents, and the evaluation of adaptive systems.</p>
+<p><strong>Open to collaboration.</strong> I&rsquo;m interested in remote collaborations with PhD researchers working on information retrieval, agentic AI, sequential decision-making, and ML/optimization &mdash; especially projects connecting information quality to downstream decision value. <a href="mailto:r2barati@torontomu.ca">Get in touch</a>.</p>
 
-<h2>Publications</h2>
-<ul>
-<li>Reza Barati and Qinmin Hu. Orch2Act: Is There Anything to Orchestrate? Bounding the
-Value of Expert Orchestration. <em>Findings of the 26th International Conference on
-Autonomous Agents and Multiagent Systems (AAMAS)</em>, 2027. To appear.</li>
-<li>Reza Barati and Qinmin Hu. gym-invmgmt: An Open Benchmarking Framework for Inventory
-Management Methods. <em>IEEE/WIC International Conference on Web Intelligence and
-Intelligent Agent Technology (WI-IAT)</em>, 2026. Accepted.
-<a href="https://arxiv.org/abs/2605.11355">arXiv:2605.11355</a>.</li>
-</ul>
+<h2 id="research">Research</h2>
 
-<h2>Software</h2>
-<ul>
-<li><a href="https://github.com/r2barati/gym-invmgmt">gym-invmgmt</a>: multi-echelon
-inventory environments with one shared simulator, information contract and scoring contract
-for reinforcement learning, stochastic programming, heuristics and language-model
-baselines.</li>
-<li><a href="https://github.com/r2barati/gym-invmgmt-paper">gym-invmgmt-paper</a>: code,
-checkpoints and records that reproduce the benchmark paper.</li>
-</ul>
+<div class="post">
+<p class="stamp">Developing</p>
+<h3>Multi-Agent Business Simulation</h3>
+<p>Developing simulation environments for studying interactions among autonomous business agents, integrating operational decisions, financial constraints, and long-term organizational outcomes.</p>
+</div>
 
-<h2>Education</h2>
-<div class="entry"><span class="head">PhD, Computer Science</span>, Toronto Metropolitan
-University, 2024 to present. <span class="where">Candidacy examination passed December 2026;
-expected graduation Spring 2028.</span></div>
-<div class="entry"><span class="head">MSc, Computer Science</span>, Toronto Metropolitan
-University, 2023 to 2024.</div>
-<div class="entry"><span class="head">BComm, Law and Business</span>, Toronto Metropolitan
-University, 2018 to 2023.</div>
+<div class="post">
+<p class="stamp">Developing</p>
+<h3>Efficient Time-Series Foundation Models</h3>
+<p>Investigating lightweight forecasting architectures, computationally efficient learning, and generalization across diverse time-series domains.</p>
+</div>
 
-<h2>Experience</h2>
-<div class="entry"><span class="head">Graduate Assistant and Research Assistant</span>,
-Toronto Metropolitan University, 2023 to present. <span class="where">Assisted undergraduate
-computer science laboratories (CPS510). Contributed to the university's CrisisFACTS team at
-TREC 2023.</span></div>
-<div class="entry"><span class="head">President</span>, Shahriar Distribution (Gilaki
-Foods), Thornhill. <span class="where">Wholesale food distribution; I lead the company's
-online and wholesale channel expansion.</span></div>
-<div class="entry"><span class="head">EVIDORIQ Advisory</span>. <span class="where">Decision
-science and AI consulting.</span></div>
+<div class="post">
+<p class="stamp">Developing</p>
+<h3>Adaptive AI Agent Architectures</h3>
+<p>Studying how planning, memory, retrieval, verification, and tool-use mechanisms affect the effectiveness, efficiency, and adaptability of language-model-based agents.</p>
+</div>
 
-<h2>Reviews</h2>
-<p>Reviewer for The Web Conference (WWW) 2027.</p>
+<div class="post">
+<p class="stamp">Developing</p>
+<h3>Foundation Models for Sequential Decisions</h3>
+<p>Exploring transferable decision-making models that can adapt across operational problems, environments, and optimization objectives.</p>
+</div>
 
-<h2>Certifications</h2>
-<ul>
-<li>Project Management Professional (PMP), 2024</li>
-<li>TensorFlow Developer Certificate, 2024</li>
-<li>Financial Risk Manager (FRM) Part I, passed 2024</li>
-<li>CFA Level I, passed 2022</li>
-</ul>
+<div class="post">
+<p class="stamp">Developing</p>
+<h3>Forecasting Robustness and Generalization</h3>
+<p>Investigating the reliability of forecasting models under distribution shifts, with emphasis on reproducible evaluation, model selection, and out-of-distribution performance.</p>
+</div>
 
+<div class="post">
+<p class="stamp">Conference submitted</p>
+<h3>Evaluating web-agent context</h3>
+<p>Web agents compress long pages to fit limited context windows, but compression is judged by what it retains, not by whether the agent can still choose correctly. I study decision-valid evaluation of context: paired page states differing in one decision-critical fact, where a context passes only if the agent acts correctly on both.</p>
+</div>
+
+<div class="post">
+<p class="stamp">Conference submitted</p>
+<h3>Decision-aware information retrieval</h3>
+<p>Retrieval and forecasting systems are usually judged by prediction quality, but an agent consumes information in order to <em>act</em>. I study when better-ranked or additional information actually improves downstream decisions &mdash; and when it can make them worse.</p>
+</div>
+
+<div class="post">
+<p class="stamp">Conference submitted</p>
+<h3>Adaptive decision systems</h3>
+<p>Fixed pipelines &mdash; one retriever, one forecaster, one policy &mdash; cannot stay optimal everywhere. I investigate when a system should retrieve, ignore, reinterpret, or switch information sources, and when it should change the decision policy itself.</p>
+</div>
+
+<h2 id="selected">Selected research</h2>
+
+<div class="post">
+<p><strong>gym-invmgmt: An Open Benchmarking Framework for Inventory Management Methods.</strong><br>
+Reza Barati, Qinmin Vivian Hu.<br>
+Accepted at WI-IAT 2026, the IEEE/WIC/ACM International Joint Conference on Web Intelligence and Intelligent Agent Technology.<br>
+<a href="https://arxiv.org/abs/2605.11355">Paper</a> &middot; <a href="https://github.com/r2barati/gym-invmgmt-paper">Code</a> &middot; <a href="https://pypi.org/project/gym-invmgmt/">Package</a> &middot; <a href="https://doi.org/10.5281/zenodo.24175390">Slides</a></p>
+</div>
+
+<h2 id="software">Software</h2>
+
+<p><strong>gym-invmgmt</strong> &mdash; open benchmarking suite for inventory management: Gymnasium-compatible environments with reference classical and reinforcement-learning policies. <a href="https://github.com/r2barati/gym-invmgmt">GitHub</a> &middot; <a href="https://pypi.org/project/gym-invmgmt/">PyPI</a> &middot; <a href="https://huggingface.co/datasets/rezabarati/gym-invmgmt-weights">Trained weights</a></p>
+
+<div class="post">
+<p class="stamp">PhD Research &middot; 2024&ndash;Present</p>
+<h3>Autonomous Profitability Agents using Foundation Models and Reinforcement Learning (Proposed research topic)</h3>
+<p>Developing intelligent agents that integrate information retrieval, forecasting, reinforcement learning, and operations research to make adaptive, reliable sequential decisions under uncertainty.</p>
+</div>
+
+<div class="post">
+<p class="stamp">MSc Thesis &middot; 2024</p>
+<h3>E-ZERO: A More Efficient Foundation Model for Zero-Shot Forecasting</h3>
+<p>Research on efficient foundation models for time-series forecasting, emphasizing zero-shot generalization and computational efficiency.</p>
+</div>
+
+<h2 id="reviews">Reviews</h2>
+
+<p>Reviewer for <em>Engineering Applications of Artificial Intelligence</em> (Elsevier, 2 reviews in 2026)</p>
+
+<h2 id="about">About</h2>
+
+<p>Reza Barati is a PhD researcher in Computer Science at Toronto Metropolitan University, working on sequential decision-making under uncertainty. He is supervised by <a href="https://www.torontomu.ca/cs/our-people/qinmin-vivian-hu/">Dr. Qinmin (Vivian) Hu</a> (<a href="https://scholar.google.com/citations?user=u9pfO64AAAAJ&hl=en">Google Scholar</a>).</p>
+
+<p class="footer">&copy; 2026 Reza Barati</p>
+
+</div>
 </body>
 </html>
